@@ -4,39 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChatClean API — messy chat exports, clean data out</title>
-<meta name="description" content="ChatClean API is live on RapidAPI. Turn WhatsApp and Telegram exports into structured JSON or CSV for analysis, with optional anonymization.">
+<meta name="description" content="Turn WhatsApp and Telegram exports into structured JSON or CSV for automation tools and AI agents.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta property="og:title" content="ChatClean API">
-<meta property="og:description" content="Messy chat exports in. Clean data out. Live on RapidAPI.">
-<meta property="og:image" content="social-card.svg">
+<meta property="og:description" content="Messy chat exports in. Clean data out.">
+<meta property="og:image" content="https://chatclean-api.onrender.com/social-card.png">
+<link rel="canonical" href="https://chatclean-api.onrender.com/">
+<meta name="robots" content="index,follow">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ChatClean API","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://chatclean-api.onrender.com/","description":"Turn WhatsApp and Telegram exports into structured JSON or CSV with optional anonymization.","offers":[{"@type":"Offer","name":"BASIC","price":"0","priceCurrency":"USD","url":"https://rapidapi.com/lukinha1214/api/chatclean-api"},{"@type":"Offer","name":"PRO","price":"19","priceCurrency":"USD"},{"@type":"Offer","name":"ULTRA","price":"49","priceCurrency":"USD"},{"@type":"Offer","name":"MEGA","price":"149","priceCurrency":"USD"}]}</script>
 <style>
-:root{color-scheme:light dark;--bg:#0b1020;--card:#141b33;--text:#f4f6ff;--muted:#b8c0d9;--accent:#67e8a5;--line:#283356}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1c2b5c,transparent),var(--bg);color:var(--text);line-height:1.55}a{color:var(--accent)}
-.wrap{max-width:1080px;margin:auto;padding:32px 20px 64px}nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{font-weight:800;letter-spacing:.02em}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted);font-size:14px}.pill a{text-decoration:none;font-weight:700}
-.hero{padding:64px 0 36px;max-width:820px}h1{font-size:clamp(38px,7vw,72px);line-height:.98;margin:0 0 20px}h1 strong{color:var(--accent)}.lead{font-size:21px;color:var(--muted);max-width:720px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.cta{display:inline-block;background:var(--accent);color:#06251a;border-radius:999px;padding:13px 20px;font-weight:800;text-decoration:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);border-radius:20px;padding:22px}.card h2,.card h3{margin-top:0}.muted{color:var(--muted)}.price{font-size:42px;font-weight:850}.small{font-size:15px;color:var(--muted);font-weight:500}code{background:#0a0f22;border:1px solid var(--line);border-radius:8px;padding:2px 7px}
-.demo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}textarea,pre{width:100%;min-height:260px;border:1px solid var(--line);border-radius:16px;background:#0a0f22;color:var(--text);padding:16px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow:auto}label{display:block;margin:12px 0;color:var(--muted)}
-button{background:var(--accent);color:#06251a;border:0;border-radius:999px;padding:13px 20px;font-weight:800;cursor:pointer}button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}footer{margin-top:52px;color:var(--muted);border-top:1px solid var(--line);padding-top:22px}
-.notice{border-left:4px solid var(--accent);padding:12px 16px;background:#101a30;border-radius:10px;color:var(--muted)}
+:root{color-scheme:light dark;--bg:#0b1020;--card:#141b33;--text:#f4f6ff;--muted:#b8c0d9;--accent:#6ee7b7;--line:#2a355c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 20% -10%,#24356e,transparent),var(--bg);color:var(--text)}
+.wrap{max-width:1080px;margin:auto;padding:32px 20px 64px}nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{font-weight:800;letter-spacing:.02em}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:14px}
+.hero{padding:64px 0 36px;max-width:820px}h1{font-size:clamp(38px,7vw,72px);line-height:.98;margin:0 0 20px}.lead{font-size:20px;line-height:1.55;color:var(--muted)}strong{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:20px;padding:22px}.card p,.muted{color:var(--muted);line-height:1.55}.price{font-size:36px;font-weight:800}.small{font-size:14px}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}textarea,pre{width:100%;min-height:280px;border-radius:16px;border:1px solid var(--line);background:#090e1d;color:var(--text);padding:16px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}pre{overflow:auto;white-space:pre-wrap}
+button{background:var(--accent);color:#06251a;border:0;border-radius:999px;padding:13px 20px;font-weight:800;cursor:pointer}button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}label{display:flex;gap:9px;align-items:center;color:var(--muted);margin:14px 0}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.notice{border-left:4px solid var(--accent);padding:12px 16px;background:#101a30;border-radius:10px;color:var(--muted);line-height:1.55}code{background:#090e1d;padding:2px 6px;border-radius:6px}footer{color:var(--muted);margin-top:48px;line-height:1.6}
 @media(max-width:760px){.demo{grid-template-columns:1fr}.hero{padding-top:42px}}
 </style>
 </head>
 <body><main class="wrap">
-<nav><div class="logo">ChatClean API</div><div class="pill">Live on <a href="https://rapidapi.com/lukinha1214/api/chatclean-api">RapidAPI</a></div></nav>
+<nav><div class="logo">ChatClean API</div><div class="pill">Live API · free BASIC plan</div></nav>
 <section class="hero">
 <h1>Messy chat exports in. <strong>Clean data</strong> out.</h1>
-<p class="lead">One API call turns WhatsApp and Telegram exports into structured messages, timestamps, senders, links and summary counts. Built for analysts, researchers, support teams and AI agents that need chat data without manual cleanup.</p>
-<p class="notice"><strong>Live now:</strong> ChatClean API is available on RapidAPI. The demo below runs in your browser with sample data so you can preview the output shape before subscribing.</p>
-<div class="actions"><a class="cta" href="https://rapidapi.com/lukinha1214/api/chatclean-api">Get ChatClean on RapidAPI</a></div>
+<p class="lead">One API call turns WhatsApp and Telegram exports into structured messages, timestamps, participant counts, links, media markers and optional anonymization — ready for automation tools and AI agents.</p>
+<div class="actions" style="margin:24px 0"><a href="https://rapidapi.com/lukinha1214/api/chatclean-api"><button>Test free — BASIC $0, no card</button></a><a href="#demo"><button class="secondary">See fake-data demo</button></a></div>
+<p class="notice"><strong>Start free:</strong> the BASIC plan on RapidAPI is $0 and needs no card. <strong>Demo honesty:</strong> the demo below is a local example with fake data. It runs only in your browser, does not call the real API, and does not upload, store or send your text anywhere.</p>
 </section>
+
 <section class="grid" aria-label="Features">
-<article class="card"><h2>WhatsApp + Telegram</h2><p>Parses common Brazilian and US WhatsApp text exports and Telegram-style messages into one consistent structure.</p></article>
+<article class="card"><h2>WhatsApp + Telegram</h2><p>Parses common Brazilian and US WhatsApp text exports and Telegram JSON exports, including multi-line messages.</p></article>
 <article class="card"><h2>JSON or CSV</h2><p>JSON for software and agents. CSV for spreadsheets, audits and quick human review.</p></article>
-<article class="card"><h2>Privacy controls</h2><p>Optional anonymization for names, emails, phone numbers and URLs before data reaches downstream tools.</p></article>
+<article class="card"><h2>Privacy controls</h2><p>Optional anonymization for names, emails, phone numbers and Brazilian CPF numbers before data reaches an agent or teammate.</p></article>
 </section>
-<section style="margin-top:42px">
-<h2>Try the browser demo</h2>
-<p class="muted">Paste a small WhatsApp export sample. For your safety, do not paste private conversations into a public demo page.</p>
+
+<section id="demo" style="margin-top:42px">
+<h2>Local demo with fake data</h2>
+<p class="muted">This example runs only in your browser and does not call the real API. The sample names and messages are fake. Do not paste private conversations into demos.</p>
 <div class="demo">
 <div>
 <textarea id="input" aria-label="Chat export sample"></textarea>
@@ -46,37 +52,51 @@ button{background:var(--accent);color:#06251a;border:0;border-radius:999px;paddi
 <pre id="output" aria-live="polite">Your structured result will appear here.</pre>
 </div>
 </section>
+
 <section style="margin-top:42px">
-<h2>Pricing on RapidAPI</h2>
-<p class="muted">Live test pricing on RapidAPI. See the RapidAPI listing for current quotas and terms. Prices may change; no revenue is promised.</p>
+<h2>Simple launch pricing</h2>
+<p class="muted">Start with the free BASIC plan on RapidAPI — $0, no card. Current request quotas are shown on the RapidAPI pricing page.</p>
 <div class="grid">
-<article class="card"><h3>PRO</h3><div class="price">US$19<span class="small">/month</span></div><p>For individual builders cleaning occasional exports.</p><p><a href="https://rapidapi.com/lukinha1214/api/chatclean-api">Subscribe on RapidAPI</a></p></article>
-<article class="card"><h3>ULTRA</h3><div class="price">US$49<span class="small">/month</span></div><p>For recurring analysis, support and research workflows.</p><p><a href="https://rapidapi.com/lukinha1214/api/chatclean-api">Subscribe on RapidAPI</a></p></article>
-<article class="card"><h3>MEGA</h3><div class="price">US$149<span class="small">/month</span></div><p>For teams and agents processing chat exports at higher volume.</p><p><a href="https://rapidapi.com/lukinha1214/api/chatclean-api">Subscribe on RapidAPI</a></p></article>
+<article class="card" style="border-color:var(--accent)"><h3>BASIC — test free</h3><div class="price">$0<span class="small">/mo</span></div><p>No card required<br>JSON + CSV<br>Anonymization</p><p><a href="https://rapidapi.com/lukinha1214/api/chatclean-api"><button>Test free on RapidAPI</button></a></p></article>
+<article class="card"><h3>PRO</h3><div class="price">$19<span class="small">/mo</span></div><p>For production use<br>JSON + CSV<br>Anonymization</p></article>
+<article class="card"><h3>ULTRA</h3><div class="price">$49<span class="small">/mo</span></div><p>Higher production volume<br>JSON + CSV<br>Anonymization</p></article>
+<article class="card"><h3>MEGA</h3><div class="price">$149<span class="small">/mo</span></div><p>Highest listed plan<br>JSON + CSV<br>Anonymization</p></article>
 </div>
 </section>
+
 <section class="grid" style="margin-top:42px">
-<article class="card"><h2>API shape</h2><p><code>GET /health</code></p><p><code>POST /clean</code></p><p><code>POST /clean/csv</code></p><p class="muted">Subscribe and get your API key on <a href="https://rapidapi.com/lukinha1214/api/chatclean-api">RapidAPI</a>.</p></article>
-<article class="card"><h2>Only use data you may use</h2><p>ChatClean processes exports supplied by the customer. You are responsible for consent, privacy law and retention in your workflow.</p></article>
-<article class="card"><h2>Built for boring work</h2><p>Dates, broken lines, leaked identifiers and inconsistent exports are boring until they block a report. ChatClean removes that friction.</p></article>
+<article class="card"><h2>API shape</h2><p><code>GET /health</code></p><p><code>POST /clean</code></p><p><code>POST /clean?format=csv</code></p></article>
+<article class="card"><h2>Only use data you may use</h2><p>ChatClean processes exports supplied by the customer. It does not log into WhatsApp or Telegram accounts. Customers must have the right to process the conversations they submit.</p></article>
+<article class="card"><h2>Built for boring work</h2><p>Dates, broken lines, leaked identifiers and inconsistent exports are exactly the kind of cleanup automation projects should not rebuild every time.</p></article>
 </section>
-<footer>ChatClean API is live on <a href="https://rapidapi.com/lukinha1214/api/chatclean-api">RapidAPI</a>. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="mailto:lukinha1214@gmail.com">Support</a></footer>
+<section class="grid" style="margin-top:42px" aria-label="Use cases and FAQ">
+<article class="card"><h2>For AI agents</h2><p>Anonymize and structure conversations before an LLM summarizes, classifies or extracts tasks.</p></article>
+<article class="card"><h2>For support teams</h2><p>Turn exported chats into searchable rows for audits, QA and spreadsheet review.</p></article>
+<article class="card"><h2>For automation builders</h2><p>Skip rebuilding parsers for locale dates, broken lines, links and media placeholders.</p></article>
+</section>
+<section style="margin-top:42px"><h2>FAQ</h2><div class="grid">
+<article class="card"><h3>Does it log into WhatsApp?</h3><p>No. You send an export you have the right to process.</p></article>
+<article class="card"><h3>Can I test first?</h3><p>Yes. Use the local fake-data demo above, then test the real API on the free BASIC plan on RapidAPI — $0, no card.</p></article>
+<article class="card"><h3>What comes out?</h3><p>Structured JSON or CSV with timestamps, senders, message types, counts and optional anonymization.</p></article>
+</div></section>
+<footer>ChatClean API is live on <a href="https://rapidapi.com/lukinha1214/api/chatclean-api">RapidAPI</a>. Related tool: <a href="https://apify.com/lukinha1214/brazil-data-cleaner">Brazil Data Cleaner on Apify</a>. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/llms.txt">llms.txt</a></footer>
 </main>
 <script>
-const sample=`31/12/2026, 21:41 - Maria Silva: Oi, meu email é maria@example.com\n31/12/2026, 21:42 - João Pereira: Veja https://example.com/a e ligue +55 68 99999-0000\ncontinuação da mensagem`;
+const sample=`31/12/2026, 21:41 - Maria Silva: Oi, meu email é maria@example.com\n31/12/2026, 21:42 - João Santos: Veja https://example.com/oferta\nsegunda linha da mensagem\n01/01/2027, 09:00 - Maria Silva: <Media omitted>`;
 const input=document.querySelector('#input'), output=document.querySelector('#output'), anon=document.querySelector('#anon');
 function loadSample(){input.value=sample;run()}
 function clean(){
-const lines=input.value.split(/\r?\n/); const messages=[]; const labels=new Map();
-const label=name=>{if(!labels.has(name))labels.set(name,`Person ${labels.size+1}`);return labels.get(name)};
-for(const line of lines){
-const m=line.match(/^(\d{1,2}\/\d{1,2}\/\d{2,4}),\s*(\d{1,2}:\d{2})\s*-\s*([^:]+):\s?(.*)$/);
-if(m){let text=m[4]; if(anon.checked){text=text.replace(/\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b/g,'[email]').replace(/https?:\/\/\S+/g,'[url]').replace(/(?:\+?\d[\d\s().-]{7,}\d)/g,'[phone]')} messages.push({date:m[1],time:m[2],sender:anon.checked?label(m[3].trim()):m[3].trim(),text,kind:/https?:\/\//.test(m[4])?'link':'text'});}
-else if(messages.length&&line.trim()){messages[messages.length-1].text+='\n'+line; if(/https?:\/\//.test(line)) messages[messages.length-1].kind='link';}
+ const lines=input.value.split(/\r?\n/); const messages=[]; const labels=new Map();
+ const label=name=>{if(!labels.has(name))labels.set(name,`Person ${labels.size+1}`);return labels.get(name)};
+ for(const line of lines){
+  const m=line.match(/^(\d{1,2}\/\d{1,2}\/\d{2,4}),\s*(\d{1,2}:\d{2})\s*-\s*([^:]+):\s?(.*)$/);
+  if(m){let text=m[4]; if(anon.checked){text=text.replace(/\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b/g,'[email]').replace(/\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b/g,'[document]')}
+   messages.push({date:m[1],time:m[2],sender:anon.checked?label(m[3].trim()):m[3].trim(),text,kind:/https?:\/\//.test(text)?'link':(/media omitted|mídia omitida/i.test(text)?'media':'text')});}
+  else if(messages.length&&line.trim()){messages[messages.length-1].text+='\n'+line; if(/https?:\/\//.test(line))messages[messages.length-1].kind='link';}
+ }
+ return {ok:messages.length>0,demo:'browser-only mock',anonymized:anon.checked,summary:{message_count:messages.length,participant_count:new Set(messages.map(m=>m.sender)).size},messages};
 }
-return {ok:messages.length>0,demo:'browser-only preview',live_api:'https://rapidapi.com/lukinha1214/api/chatclean-api',anonymized:anon.checked,summary:{message_count:messages.length,sender_count:new Set(messages.map(m=>m.sender)).size,link_count:messages.filter(m=>m.kind==='link').length},messages};
-}
-function run(){try{output.textContent=JSON.stringify(clean(),null,2)}catch(e){output.textContent='Could not clean this sample. Check the export format.'}}
+function run(){try{output.textContent=JSON.stringify(clean(),null,2)}catch(e){output.textContent='Could not parse this sample. Check the export format.'}}
 document.querySelector('#run').addEventListener('click',run);
 document.querySelector('#sample').addEventListener('click',loadSample);
 loadSample();

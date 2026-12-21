@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Machine-readable summary for AI agents: https://chatclean-api.onrender.com/llms.txt
+Sitemap: https://chatclean-api.onrender.com/sitemap.xml

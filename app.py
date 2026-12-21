@@ -256,6 +256,18 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(200, page.read_bytes(), "application/json; charset=utf-8")
             else:
                 self._json(404, {"ok": False, "error": "not found"})
+        elif parsed.path in {"/llms.txt", "/robots.txt", "/sitemap.xml"}:
+            filename = parsed.path.lstrip("/")
+            content_types = {
+                "llms.txt": "text/plain; charset=utf-8",
+                "robots.txt": "text/plain; charset=utf-8",
+                "sitemap.xml": "application/xml; charset=utf-8",
+            }
+            page = Path(__file__).with_name(filename)
+            if page.exists():
+                self._send(200, page.read_bytes(), content_types[filename])
+            else:
+                self._json(404, {"ok": False, "error": "not found"})
         elif parsed.path in {"/", "/terms", "/privacy"}:
             filename = {"/": "index.html", "/terms": "terms.html", "/privacy": "privacy.html"}[parsed.path]
             page = Path(__file__).with_name(filename)

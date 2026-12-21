@@ -1,0 +1,25 @@
+# ChatClean API
+
+> ChatClean turns WhatsApp and Telegram chat exports into structured JSON or CSV for automation tools and AI agents, with optional anonymization of names, emails, phone numbers and Brazilian CPF numbers. It does not log into WhatsApp or Telegram accounts; customers supply exports they have the right to process.
+
+## Try it
+
+- [ChatClean API on RapidAPI](https://rapidapi.com/lukinha1214/api/chatclean-api): subscribe to the free BASIC plan ($0, no card) to test the real API. Paid plans: PRO $19/month, ULTRA $49/month, MEGA $149/month. Current request quotas are shown on the RapidAPI pricing page.
+- [ChatClean home and local fake-data demo](https://chatclean-api.onrender.com/): the demo on this page runs only in the browser with fake sample data and does not call the real API.
+- [Health check](https://chatclean-api.onrender.com/health): service status.
+- [OpenAPI description](https://chatclean-api.onrender.com/openapi.json): machine-readable API description.
+
+## API shape
+
+- `GET /health` — service status.
+- `POST /clean` — clean a WhatsApp text export or Telegram JSON export; returns structured JSON.
+- `POST /clean?format=csv` — same cleanup, returns CSV.
+
+## Related tool
+
+- [Brazil Data Cleaner on Apify](https://apify.com/lukinha1214/brazil-data-cleaner): related Actor for cleaning Brazilian chat exports and decoding Brazilian codes (boleto, Pix copia-e-cola, NF-e key).
+
+## Policies
+
+- [Terms](https://chatclean-api.onrender.com/terms)
+- [Privacy](https://chatclean-api.onrender.com/privacy)
